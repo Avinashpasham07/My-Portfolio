@@ -6,6 +6,7 @@ import HeroSection from "./components/HeroSection";
 import ProjectsSection from "./components/ProjectsSection";
 import SkillsSection from "./components/SkillsSection";
 import AboutSection from "./components/AboutSection";
+import ExperienceSection from "./components/ExperienceSection";
 import Contact from "./components/Contact";
 import Navbar from "./components/Navbar";
 import MarqueeSection from "./components/MarqueeSection";
@@ -138,7 +139,10 @@ const App = () => {
 
       <AboutSection />
 
+
       <SkillsSection onOpenCaseStudy={openCaseStudy} />
+      
+      <ExperienceSection onOpenCaseStudy={openCaseStudy} />
       <ProjectsSection
         onOpenCaseStudy={openCaseStudy}
         returnProjectSlug={returnProjectSlug}
