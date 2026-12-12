@@ -38,7 +38,7 @@ export default function SocialBar() {
   const socialLinks = [
     { icon: <FaLinkedinIn />, link: "https://www.linkedin.com/in/avinashyadavpasham/" },
     { icon: <FaGithub />, link: "https://github.com/Avinashpasham07" },
-    { icon: <FaEnvelope />, link: "mailto:avinashyadav18@gmail.com" },
+    { icon: <FaEnvelope />, link: "mailto:avinashpasham18@gmail.com" },
   ];
 
   return (

@@ -48,13 +48,8 @@ const HeroSection = () => {
       {/* Huzaif-Inspired Atmosphere */}
 
 
-      {/* Decorative Index */}
-      <div className="absolute top-10 right-10 flex items-center gap-4 z-20">
-        <span className="font-mono text-xs tracking-widest text-white/20 uppercase">Ready to work</span>
-        <div className="w-2 h-2 rounded-full bg-[#c2a4ff] animate-pulse" />
-      </div>
 
-      <div className="container mx-auto px-6 relative z-10 pt-20">
+      <div className="container mx-auto px-6 relative z-20 pt-20">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -109,15 +104,16 @@ const HeroSection = () => {
           {/* High-End CTAs */}
           <div className="flex flex-col md:flex-row gap-8 items-center mt-8">
             <Magnetic strength={0.4}>
-              <motion.button
-                variants={wordVariants}
-                onClick={() => window.open("https://drive.google.com/file/d/1zPvXefFsT_QPDypJAFd8d-Wg0pPjunuA/preview", "_blank")}
-                className="group relative px-12 py-5 bg-white text-black font-black rounded-full overflow-hidden transition-all hover:scale-105 active:scale-95 flex items-center gap-4 shadow-[0_0_30px_rgba(255,255,255,0.1)]"
+              <a
+                href="https://drive.google.com/file/d/1oxDrYmK_d_GkvthL04OCoCQf3-Dcyzdh/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative px-10 py-4 bg-white text-black font-black rounded-full overflow-hidden transition-all duration-300 hover:scale-105 active:scale-95 flex items-center gap-4 shadow-[0_0_30px_rgba(255,255,255,0.12)]"
               >
-                <div className="px-5 py-5 absolute inset-x-0 bottom-0 h-1 bg-[#c2a4ff] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
-                <span className="text-sm tracking-[0.2em] uppercase font-bold">View Resume</span>
-                <span className="text-3xl -rotate-45 group-hover:rotate-0 transition-transform duration-300">→</span>
-              </motion.button>
+                <div className="absolute inset-0 bg-[#c2a4ff] translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out pointer-events-none" />
+                <span className="relative z-10 text-sm tracking-[0.2em] uppercase font-bold">View Resume</span>
+                <span className="relative z-10 text-2xl -rotate-45 group-hover:rotate-0 transition-transform duration-300">→</span>
+              </a>
             </Magnetic>
 
           </div>
@@ -129,7 +125,7 @@ const HeroSection = () => {
         <span className="text-7xl font-display font-black text-white/5 tracking-tighter">001</span>
       </div>
 
-      <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-[#030303] via-[#030303]/40 to-transparent z-10" />
+      <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-[#030303] via-[#030303]/40 to-transparent z-10 pointer-events-none" />
     </section>
   );
 };

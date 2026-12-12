@@ -6,27 +6,13 @@ import { FaArrowRight } from "react-icons/fa";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("home");
-  const [time, setTime] = useState("");
   const [isScrolled, setIsScrolled] = useState(false);
 
-  // 1. Live Clock Logic (Industrial Feel)
   useEffect(() => {
-    const updateTime = () => {
-      const now = new Date();
-      setTime(now.toLocaleTimeString("en-US", {
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false
-      }));
-    };
-    updateTime();
-    const interval = setInterval(updateTime, 1000);
-
     const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
 
     return () => {
-      clearInterval(interval);
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
